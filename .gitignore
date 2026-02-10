@@ -1,0 +1,22 @@
+# NetBeans build artifacts
+build/
+dist/
+nbproject/private/
+
+# IntelliJ build artifacts
+out/
+.idea/
+
+# OS specific files
+Thumbs.db
+.DS_Store
+
+# Java artifacts
+*.class
+*.jar
+*.war
+*.ear
+
+# Project specific exclusions (optional, if you want to exclude data files)
+# *.data
+# *.txt (note: Some txt files like Admin.txt might be needed as templates, but usually data files are excluded)
